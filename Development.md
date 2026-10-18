@@ -77,7 +77,7 @@ Dependabot updates GitHub Actions and Gradle dependencies monthly (minor and pat
 These pages are the `docs/` folder of the repository. On every push to `main` that changes `docs/`, the `wiki.yml`
 workflow publishes them to the GitHub wiki using [`Andrew-Chen-Wang/github-wiki-action`][github-wiki-action]:
 
-*   `docs/README.md` becomes the wiki's `Home` page, `docs/_Sidebar.md` its sidebar.
+*   `docs/README.md` becomes the wiki's `Home` page, `docs/_Sidebar.md` its sidebar and `docs/_Footer.md` its footer.
 *   Links written as `./Page-Name.md` work both in the repository and in the wiki - the action rewrites them to wiki
     links. Link to files outside `docs/` (source code, other READMEs) with absolute URLs to the `main` branch, e.g.
     `https://github.com/damianmalczewski/sample-coupon-service/blob/main/...` - a relative `../` link breaks in the
